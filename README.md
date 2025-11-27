@@ -1,2 +1,1 @@
-# OdontoFresh
-Sistema de gestión para consultorios odontológicos. 
+"# Odonto Fresh" 
